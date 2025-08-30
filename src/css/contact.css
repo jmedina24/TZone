@@ -1,0 +1,28 @@
+.contact {
+  padding: 20px;
+}
+
+.contact__title {
+  font-family: "Cooper Hewitt", sans-serif;
+  font-weight: 700;
+}
+
+.contact__form {
+  font-family: "Cooper Hewitt", sans-serif;
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.contact__btn {
+  margin-top: 30px;
+  width: 100%;
+  padding: 25px;
+  border-radius: 25px;
+  background-color: #0081ea;
+  color: white;
+  border: none;
+  font-family: "Cooper Hewitt", sans-serif;
+  font-weight: 700;
+}

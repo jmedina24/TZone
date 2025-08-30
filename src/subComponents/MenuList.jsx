@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 const MenuList = ({ closeMenu }) => {
   const [isProductOpen, setIsProductOpen] = useState(false);
-  const estado = false;
+  const estado = true;
 
   useEffect(() => {
     document.body.style.overflow = "hidden";
@@ -56,7 +56,7 @@ const MenuList = ({ closeMenu }) => {
             ) : (
               ""
             )}
-            <Link className="menuList__option" to="#">
+            <Link className="menuList__option" to="/contact">
               <i className="bi bi-input-cursor"></i>
               <span className="menuList__toption-text">Contacto</span>
             </Link>
