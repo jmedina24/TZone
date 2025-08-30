@@ -1,0 +1,34 @@
+.header{
+    padding: 15px 0px;
+    border-bottom: 2.5px solid #0081EA;
+}
+
+.header__subContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.header__logo{
+    width: 100%;
+    height: 60px;
+}
+
+.header__container-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bi-list{
+    font-size: 35px;
+    color: black;
+}
+
+.menu__btn{
+    background: inherit;
+    border: none;
+    margin: 0px;
+    padding: 0;
+}

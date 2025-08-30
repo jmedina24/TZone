@@ -1,0 +1,46 @@
+.userMenu__user-photo {
+  width: 50px;
+}
+
+.userMenu__user-container {
+  background-color: #0081ea;
+  padding: 10px 15px 10px 0px;
+  border-radius: 25px;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  font-family: 'Cooper Hewitt', sans-serif;
+  font-weight: 700;
+}
+
+.userMenu{
+    position: relative;
+}
+
+.userMenu__profile-options{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    border: 1px solid black;
+    z-index: 1;
+    list-style: none;
+    opacity: 0.95;
+    padding: 0.5rem 0;
+    border-radius: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    padding: 60px 10px 0px 10px;
+}
+
+.userMenu__option-text{
+    margin-left: 15px;
+}
+
+.userMenu__option{
+    margin-bottom: 10px;
+    font-family: 'Cooper Hewitt', sans-serif;
+}
